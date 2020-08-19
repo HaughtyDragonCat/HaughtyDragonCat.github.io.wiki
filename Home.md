@@ -1,1 +1,1 @@
-## Welcome to the HaughtyDragonCat.github.io wiki!
+## Welcome to the [HaughtyDragonCat](HaughtyDragonCat.github.io) wiki!
